@@ -1,12 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4T876HL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    personalization_storage: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
   gtag('js', new Date());
 </script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4T876HL"></script>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 <meta name="description" content="How Fairspine Digital works — strategy-first, data-driven, full-funnel digital marketing."/>
@@ -21,6 +31,7 @@
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="stylesheet" href="/style.css?v=m1"/>
+<link rel="stylesheet" href="/cookie-consent.css?v=1"/>
 <link rel="stylesheet" href="/modern.css?v=1"/>
 </head>
 <body>
@@ -397,6 +408,7 @@ window.addEventListener('resize', function(){ if(window.innerWidth > 768) closeD
     });
   })();
 </script>
+<script src="/cookie-consent.js?v=1" defer></script>
 <script src="/modern.js?v=1" defer></script>
 </body>
 </html>

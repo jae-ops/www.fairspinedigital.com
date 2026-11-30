@@ -1,12 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4T876HL"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    personalization_storage: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
   gtag('js', new Date());
 </script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4T876HL"></script>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 <meta name="description" content="Privacy Policy — Fairspine Digital"/>
@@ -21,6 +31,7 @@
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="stylesheet" href="/style.css?v=m1"/>
+<link rel="stylesheet" href="/cookie-consent.css?v=1"/>
 <link rel="stylesheet" href="/modern.css?v=1"/>
 <style>
 .policy-body {
@@ -125,6 +136,7 @@
     <li><strong>Marketing cookies</strong> — Where applicable, we may use tracking pixels (such as the Meta Pixel or Google Tag) to measure the effectiveness of our advertising campaigns.</li>
   </ul>
   <p>You can control or disable cookies through your browser settings. Note that disabling certain cookies may affect the functionality of our website.</p>
+  <p><button type="button" class="cookie-button" onclick="fairspineCookieConsent.open()">Manage cookie preferences</button></p>
 
   <h2>4. Third-Party Services</h2>
   <p>We may use trusted third-party services to operate our business and deliver our services. These may include:</p>
@@ -315,6 +327,7 @@ window.addEventListener('resize',function(){if(window.innerWidth>768)closeDrawer
     });
   })();
 </script>
+<script src="/cookie-consent.js?v=1" defer></script>
 <script src="/modern.js?v=1" defer></script>
 </body>
 </html>
